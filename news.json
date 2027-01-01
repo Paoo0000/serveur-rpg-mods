@@ -1,0 +1,12 @@
+{
+  "update": {
+    "title": "Avant-Poste Astral déployé",
+    "changelog": "- Avant-Poste Astral généré au spawn (protection totale dans 45 blocs)\n- Familiers Astraux + Incubateur UUID\n- Boussole Astrale et Hub TAB unifiés"
+  },
+  "events": [
+    "Explorez l'Avant-Poste Astral au spawn : marmite, incubateur, portails.",
+    "Téléportation gratuite via le waypoint [SANCTUAIRE] (cooldown 5 min).",
+    "Chassez les Champions Élite pour obtenir des Éclats Dimensionnels."
+  ],
+  "next_session": "Serveur ouvert — Explorez l'Avant-Poste Astral et les Portails Alpha !"
+}
