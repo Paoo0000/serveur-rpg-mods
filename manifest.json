@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2027.01.01.021215",
-  "published_at": "2027-01-01T02:12:15Z",
+  "version": "2027.01.01.092148",
+  "published_at": "2027-01-01T09:21:48Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "mods/astralmap-1.0.0.jar",
-      "size": 73730,
-      "sha1": "380adc486255e7f71a8a1a0cb70113dda7664d58",
+      "size": 73858,
+      "sha1": "f2f5686e52acd831993a455826ffc9dd5fdb0a7e",
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralmap-1.0.0.jar"
     },
     {
