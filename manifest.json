@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2026.12.31.123830",
-  "published_at": "2026-12-31T12:38:30Z",
+  "version": "2027.01.01.021215",
+  "published_at": "2027-01-01T02:12:15Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -9,15 +9,15 @@
   "manifest_url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/manifest.json",
   "files": [
     {
-      "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
-      "size": 786009,
-      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/balm-neoforge-1.21.1-21.0.68.jar"
+      "path": "mods/astralmap-1.0.0.jar",
+      "size": 73730,
+      "sha1": "380adc486255e7f71a8a1a0cb70113dda7664d58",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralmap-1.0.0.jar"
     },
     {
       "path": "mods/darkportals-1.0.0.jar",
-      "size": 67334,
-      "sha1": "2ded47ee544474486118e40a233e62856b6a360f",
+      "size": 93080,
+      "sha1": "2af95d24b117dd29a1281b7d49925fb75c7a370a",
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/darkportals-1.0.0.jar"
     },
     {
@@ -139,24 +139,6 @@
       "size": 2814865,
       "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/Terralith_1.21.1_v2.6.2_Neoforge.jar"
-    },
-    {
-      "path": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
-      "size": 1254655,
-      "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/waystones-neoforge-1.21.1-21.1.48.jar"
-    },
-    {
-      "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
-      "size": 2186351,
-      "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/xaerominimap-neoforge-1.21.1-26.6.0.jar"
-    },
-    {
-      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-      "size": 1427078,
-      "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
     },
     {
       "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
