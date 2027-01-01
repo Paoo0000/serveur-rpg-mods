@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2027.01.01.092148",
-  "published_at": "2027-01-01T09:21:48Z",
+  "version": "2027.01.01.152312",
+  "published_at": "2027-01-01T15:23:12Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -9,16 +9,34 @@
   "manifest_url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/manifest.json",
   "files": [
     {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar",
+      "size": 85233801,
+      "sha1": "79d620effc6e99d9158cb9bd3cf6ae965716388a",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar"
+    },
+    {
+      "path": "mods/astralcore-1.0.0.jar",
+      "size": 24240,
+      "sha1": "c9281f16b1ff19dd82354303a222492d71b17006",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.0.0.jar"
+    },
+    {
       "path": "mods/astralmap-1.0.0.jar",
       "size": 73858,
       "sha1": "f2f5686e52acd831993a455826ffc9dd5fdb0a7e",
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralmap-1.0.0.jar"
     },
     {
-      "path": "mods/darkportals-1.0.0.jar",
-      "size": 93080,
-      "sha1": "2af95d24b117dd29a1281b7d49925fb75c7a370a",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/darkportals-1.0.0.jar"
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+      "size": 1245678,
+      "sha1": "55c1844b44b0e9aebffddee811429d1d06db2778",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
+    },
+    {
+      "path": "mods/darkportals-1.2.0.jar",
+      "size": 94944,
+      "sha1": "43c6fa3e77cba61dd6a8d07585e5b458051e2040",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/darkportals-1.2.0.jar"
     },
     {
       "path": "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
@@ -111,10 +129,10 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
     },
     {
-      "path": "mods/rpgstats-1.0.0.jar",
-      "size": 32981,
-      "sha1": "9b0658f7de3024fc215084d7a5aea9da1846414b",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/rpgstats-1.0.0.jar"
+      "path": "mods/rpgstats-1.1.0.jar",
+      "size": 34040,
+      "sha1": "feaa2abd9e3a012da964ea396e1c51c2162d2c6d",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/rpgstats-1.1.0.jar"
     },
     {
       "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
