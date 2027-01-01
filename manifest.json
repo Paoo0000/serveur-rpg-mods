@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2027.01.01.161225",
-  "published_at": "2027-01-01T16:12:25Z",
+  "version": "2027.01.01.163359",
+  "published_at": "2027-01-01T16:33:59Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -21,10 +21,16 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralbestiary-1.0.0.jar"
     },
     {
-      "path": "mods/astralcore-1.1.0.jar",
-      "size": 56156,
-      "sha1": "3e1c0e7e385a4bd23bad76ded7be58ba13b38abc",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.1.0.jar"
+      "path": "mods/astralcooking-1.0.0.jar",
+      "size": 69231,
+      "sha1": "3c91bd67da09996c76981a870cf5cfdd6b53497f",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcooking-1.0.0.jar"
+    },
+    {
+      "path": "mods/astralcore-1.2.0.jar",
+      "size": 65710,
+      "sha1": "22a13d304078b726933dd1f2b44b05011e7a40b6",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.2.0.jar"
     },
     {
       "path": "mods/astralmap-1.1.0.jar",
@@ -61,12 +67,6 @@
       "size": 1526850,
       "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar"
-    },
-    {
-      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
-      "size": 3160490,
-      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/FarmersDelight-1.21.1-1.3.4.jar"
     },
     {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
