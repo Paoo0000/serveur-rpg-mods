@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2027.01.01.185524",
-  "published_at": "2027-01-01T18:55:24Z",
+  "version": "2027.01.01.233307",
+  "published_at": "2027-01-01T23:33:07Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -63,10 +63,10 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
     },
     {
-      "path": "mods/darkportals-1.3.0.jar",
-      "size": 98070,
-      "sha1": "ccd1e208a4dab06374cae220ad73f5b3d2087f69",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/darkportals-1.3.0.jar"
+      "path": "mods/darkportals-1.3.1.jar",
+      "size": 98088,
+      "sha1": "39a301249a063a859c7bce503cebf22f4056b0e8",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/darkportals-1.3.1.jar"
     },
     {
       "path": "mods/entity_model_features-3.3.17-1.21-neoforge.jar",
@@ -153,10 +153,10 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
     },
     {
-      "path": "mods/rpgstats-1.4.0.jar",
-      "size": 49243,
-      "sha1": "e9e6ff23d9e69a6a7038f3da5d15f45894b3c99b",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/rpgstats-1.4.0.jar"
+      "path": "mods/rpgstats-1.4.1.jar",
+      "size": 49676,
+      "sha1": "43ad4aeaa26d8d316f952871a7984cbe66313091",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/rpgstats-1.4.1.jar"
     },
     {
       "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
@@ -181,6 +181,12 @@
       "size": 2814865,
       "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/Terralith_1.21.1_v2.6.2_Neoforge.jar"
+    },
+    {
+      "path": "resourcepacks/Astral_Chronicles_Pack.zip",
+      "size": 97968,
+      "sha1": "4698902534fce89a3daef4e9d63d517c0c77c1c4",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/resourcepacks/Astral_Chronicles_Pack.zip"
     },
     {
       "path": "resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
