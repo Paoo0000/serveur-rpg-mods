@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2027.01.01.154951",
-  "published_at": "2027-01-01T15:49:51Z",
+  "version": "2027.01.01.160000",
+  "published_at": "2027-01-01T16:00:00Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -21,16 +21,16 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralbestiary-1.0.0.jar"
     },
     {
-      "path": "mods/astralcore-1.0.0.jar",
-      "size": 24240,
-      "sha1": "c9281f16b1ff19dd82354303a222492d71b17006",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.0.0.jar"
+      "path": "mods/astralcore-1.1.0.jar",
+      "size": 56156,
+      "sha1": "3e1c0e7e385a4bd23bad76ded7be58ba13b38abc",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.1.0.jar"
     },
     {
-      "path": "mods/astralmap-1.0.0.jar",
-      "size": 73858,
-      "sha1": "f2f5686e52acd831993a455826ffc9dd5fdb0a7e",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralmap-1.0.0.jar"
+      "path": "mods/astralmap-1.1.0.jar",
+      "size": 87355,
+      "sha1": "e421725381cc1e1db6b244318d7d15fc806fcf37",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralmap-1.1.0.jar"
     },
     {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
@@ -123,10 +123,10 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
     },
     {
-      "path": "mods/rpgstats-1.2.0.jar",
-      "size": 36420,
-      "sha1": "63f44d2d3b5b2479c1032f91f739675512dfbd7a",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/rpgstats-1.2.0.jar"
+      "path": "mods/rpgstats-1.3.0.jar",
+      "size": 42517,
+      "sha1": "9c10bbe1dced765af2ab459f956456b3d9318611",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/rpgstats-1.3.0.jar"
     },
     {
       "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
