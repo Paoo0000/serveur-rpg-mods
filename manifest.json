@@ -1,7 +1,7 @@
 {
   "modpack": "Serveur Aventure & Saisons",
-  "version": "2027.01.02.134502",
-  "published_at": "2027-01-02T13:45:02Z",
+  "version": "2027.01.02.135543",
+  "published_at": "2027-01-02T13:55:43Z",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "instance_name": "Client_Modpack_1.21.1_NeoForge",
@@ -33,10 +33,10 @@
       "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcooking-1.0.0.jar"
     },
     {
-      "path": "mods/astralcore-1.6.0.jar",
-      "size": 855037,
-      "sha1": "f137cebd260567c9d78baf4679a1981515e1e43a",
-      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.6.0.jar"
+      "path": "mods/astralcore-1.7.0.jar",
+      "size": 868182,
+      "sha1": "ccac4937d75d4536d786c1fbfbd491e386ecb18d",
+      "url": "https://raw.githubusercontent.com/Paoo0000/serveur-rpg-mods/main/files/mods/astralcore-1.7.0.jar"
     },
     {
       "path": "mods/astralforging-1.0.0.jar",
