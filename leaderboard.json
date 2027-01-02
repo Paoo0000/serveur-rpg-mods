@@ -1,19 +1,13 @@
 {
-  "generated_at": "2027-01-01T23:33:07Z",
+  "generated_at": "2027-01-02T13:45:02Z",
   "players": [
     {
       "uuid": "09c364d4-c05c-4c10-baee-59824cfc15e6",
       "name": "Smurfy_One",
       "level": 2,
       "kills": 44,
-      "best": "Vitalité"
-    },
-    {
-      "uuid": "4095a075-43c0-4d1f-9752-0ac8bce22448",
-      "name": "RafComeBack",
-      "level": 1,
-      "kills": 32,
-      "best": "Force"
+      "best_stat": "Vitalité",
+      "dps": 9.6
     }
   ]
 }
